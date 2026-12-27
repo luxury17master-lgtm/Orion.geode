@@ -1,0 +1,72 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "luxury.orion",
+  "name": "ORION",
+  "version": "v0.2.4",
+  "developer": "Luxury",
+  "description": "ORION draggable control panel with six configurable transition-speed values.",
+  "tags": [
+    "gameplay",
+    "utility",
+    "interface"
+  ],
+  "settings": {
+    "orion-enabled": {
+      "name": "ORION enabled",
+      "description": "Master switch for ORION settings.",
+      "type": "bool",
+      "default": true
+    },
+    "entry-speed": {
+      "name": "Velocidad de entrada al nivel",
+      "description": "Configuración guardada. El hook de transición se implementará después.",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.1,
+      "max": 5.0
+    },
+    "play-speed": {
+      "name": "Velocidad de PLAY al nivel",
+      "description": "Configuración guardada. El hook de transición se implementará después.",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.1,
+      "max": 5.0
+    },
+    "message-speed": {
+      "name": "Velocidad de aceptar mensajes",
+      "description": "Configuración guardada. El hook de transición se implementará después.",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.1,
+      "max": 5.0
+    },
+    "exit-speed": {
+      "name": "Velocidad de salida del nivel",
+      "description": "Configuración guardada. El hook de transición se implementará después.",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.1,
+      "max": 5.0
+    },
+    "page-speed": {
+      "name": "Velocidad de cambio de página",
+      "description": "Configuración guardada. El hook de transición se implementará después.",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.1,
+      "max": 5.0
+    },
+    "list-return-speed": {
+      "name": "Velocidad de salida a la lista",
+      "description": "Configuración guardada. El hook de transición se implementará después.",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.1,
+      "max": 5.0
+    }
+  }
+}
